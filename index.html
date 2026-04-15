@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <article class="profile-card" data-testid="test-profile-card" aria-labelledby="profile-name">
+        <figure class="profile-card__avatar-group">
+          <img
+            class="profile-card__avatar"
+            data-testid="test-user-avatar"
+            src="Toluu.jpeg"
+            alt="Image of Badejo Olorunfunmi"
+            width="160"
+            height="160"
+          />
+          <figcaption class="profile-card__caption"></figcaption>
+        </figure>
+
+        <div class="profile-card__content">
+          <header class="profile-card__header">
+            <h2 id="profile-name" data-testid="test-user-name">Badejo Olorunfunmi</h2>
+            <p class="profile-card__role">Software Engineer</p>
+          </header>
+
+          <p class="profile-card__bio" data-testid="test-user-bio">
+            I am passionate about building scalable systems that solve real world problems and enhance the way humans live.
+          </p>
+
+          <section class="profile-card__time-panel" aria-labelledby="current-time-label">
+            <h3 id="current-time-label">Current Time(MS)</h3>
+            <time
+              class="profile-card__time"
+              data-testid="test-user-time"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              0
+            </time>
+          </section>
+
+          <nav class="profile-card__nav" aria-label="Social links">
+            <ul class="profile-card__social-links" data-testid="test-user-social-links">
+              <li><a data-testid="test-user-social-linkedin" href="https://www.linkedin.com/in/olorunfunmi-badejo-003a85274" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a data-testid="test-user-social-github" href="https://github.com/Toluwalase1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </nav>
+
+          <section class="profile-card__lists" aria-labelledby="hobbies-label dislikes-label">
+            <section class="profile-card__list-group">
+              <h3 id="hobbies-label">Hobbies</h3>
+              <ul class="profile-card__list" data-testid="test-user-hobbies">
+                <li>Watching Series</li>
+                <li>Jogging</li>
+                <li>Watching Real Madrid Matches</li>
+              </ul>
+            </section>
+
+            <section class="profile-card__list-group">
+              <h3 id="dislikes-label">Dislikes</h3>
+              <ul class="profile-card__list" data-testid="test-user-dislikes">
+                <li>Talkatives</li>
+                <li>Noise</li>
+                <li>Incomplete Series</li>
+              </ul>
+            </section>
+          </section>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
